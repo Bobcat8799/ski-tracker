@@ -1,7 +1,7 @@
 import csv
 
 # ---- Settings ----
-CSV_FILE = "log001.csv"   # your file name
+CSV_FILE = "log009.csv"   # your file name
 TIME_COLUMN = "t_us"        # column header for time
 ANGLE_COLUMN = "roll"      # column header for edge (roll) angle, degrees
 PITCH_COLUMN = "pitch"      # column header for pitch angle, degrees
@@ -22,7 +22,7 @@ with open(CSV_FILE, newline="") as f:
     reader = csv.DictReader(f)
     for row in reader:
         t = float(row[TIME_COLUMN])
-        angle = float(row[ANGLE_COLUMN])
+        angle = -float(row[ANGLE_COLUMN])
         pitch = float(row[PITCH_COLUMN])
 
         # Track overall maximum edge angles
